@@ -194,3 +194,128 @@ body::after {
     display: block;
     margin-top: 15px;
 }
+
+/* Status-Layout Section */
+
+.status-layout {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* img */
+
+.side-preview {
+    flex: 0 0 350px;
+    position: sticky;
+    top: 150px;
+}
+
+.side-preview img {
+    width: 100%;
+    border-radius: 15px;
+    filter: grayscale(20%) contrast(1.1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* queue content */
+
+.queue-content {
+    display: flex;
+    flex: 1;
+    gap: 30px;
+}
+
+.queue-section {
+    flex: 1;
+}
+
+.queue-section h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #1a1a1a;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.queue-section h3 small {
+    font-size: 15px;
+    font-weight: 550;
+    letter-spacing: 0.5px;
+    color: #524f4f;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.current-card {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1.5px solid #d4a017;
+}
+
+.current-card p {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #524f4f;
+    font-weight: 500;
+}
+
+.current-card strong {
+    color: #b8860b;
+    font-weight: 700;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #524f4f;
+    margin-top: 10px;
+}
+
+.badge.done {
+    background: #c1e1c1;
+    color: #1b4d3e;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.card.guest {
+    background: #e0e0e0;
+    border: 1px dashed #999;
+    text-align: center;
+    opacity: 1;
+}
+
+.card.guest p {
+    color: #000000;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.card.guest small {
+    color: #524f4f;
+    font-size: 13px;
+    font-weight: 500;
+    display: block;
+}
