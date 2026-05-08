@@ -1,3 +1,4 @@
+/* Global Section */
 * {
     margin: 0;
     padding: 0;
@@ -165,4 +166,31 @@ body::after {
     .gallery-item.large {
         grid-column: span 1;
     }
+}
+
+/* Header Section */
+
+.studio-header {
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 10;
+}
+
+.studio-header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #1a1a1a;
+    line-height: 1.1;
+}
+
+.studio-header h1 small {
+    font-size: 22px;
+    font-weight: 500;
+    color: #555;
+    letter-spacing: 1px;
+    display: block;
+    margin-top: 15px;
 }
