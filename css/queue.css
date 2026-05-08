@@ -321,3 +321,32 @@ body::after {
     font-weight: 500;
     display: block;
 }
+
+/* Contact Section */
+
+.contact-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.btn-discord {
+    display: inline-block;
+    background-color: #e0e0e0;
+    color: #524f4f;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 238, 205, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.btn-discord:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 238, 205, 0.4), 
+                0 0 10px rgba(0, 0, 0, 0.1);
+    letter-spacing: 2px;
+}
