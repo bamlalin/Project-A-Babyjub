@@ -56,7 +56,7 @@ body::after {
 
 .navbar {
     position: fixed;
-    top: 20px;
+    top: 25px;
     left: 50%;
     transform: translateX(-50%);
     width: 90%;
@@ -355,7 +355,7 @@ body::after {
     letter-spacing: 2px;
 }
 
-/* responsive content */
+/* responsive content (390px) */
 @media (max-width: 768px) {
     .status-layout {
         display: flex;
@@ -382,5 +382,52 @@ body::after {
     .studio-header h1 {
         font-size: 2.2rem;
         text-align: center;
+    }
+}
+
+.ipad-watermark {
+    display: none;
+}
+
+/* responsive content (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .side-preview {
+        display: none !important;
+    }
+
+    .queue-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 95%;
+        gap: 15px;
+        margin: 0 auto;
+    }
+
+    .queue-section {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .card {
+        padding: 15px 10px;
+        font-size: 0.9rem;
+    }
+    
+    .studio-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .ipad-watermark {
+        display: block;
+        text-align: center;
+        margin-top: -40px;
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    .ipad-watermark img {
+        width: 300px;
+        filter: grayscale(100%);
     }
 }
