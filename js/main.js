@@ -54,3 +54,23 @@ typeRadios.forEach(radio => {
         }
     });
 });
+
+const submitBtn = document.getElementById('submitBtn');
+const orderForm = document.getElementById('orderForm');
+const orderSummary = document.getElementById('orderSummary');
+const summaryText = document.getElementById('summaryText');
+
+submitBtn.addEventListener('click', () => {
+    const formData = new FormData(orderForm);
+    let output = "📋 **NEW ORDER DETAILS**\n";
+    output += "--------------------------\n";
+
+    formData.forEach((value, key) => {
+        output += `${key}: ${value}\n`;
+    });
+
+    summaryText.innerText = output;
+    orderSummary.style.display = 'block';
+
+    orderSummary.scrollIntoView({ behavior: 'smooth' });
+});

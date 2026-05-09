@@ -224,3 +224,228 @@ body::after {
         grid-column: span 1;
     }
 }
+
+/* order-section */
+.order-section {
+    max-width: 800px;
+    margin: 100px auto; 
+    padding: 20px;
+    text-align: center;
+    color: #333;
+    font-family: 'Inter', sans-serif;
+}
+
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    color: #222;
+    text-shadow: none;
+}
+
+/* ส่วน Rules & Terms */
+.rules-container {
+    background: rgba(255, 255, 255, 0.4); 
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    text-align: left;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.rules-container ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.rules-container li {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.rules-container p strong {
+    color: #222;
+}
+
+/* Step Titles */
+.step-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 30px 0 20px;
+    letter-spacing: 2px;
+    color: #222;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Step 1: Type selection */
+.type-button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.type-btn {
+    flex: 1;
+    max-width: 250px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #555;
+}
+
+.type-btn:hover {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+input[type="radio"]:checked + .type-btn {
+    background: #333;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Step 2: Details Layout */
+.character-details {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.char-label {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+/* Input Styles */
+input[type="text"], 
+select, 
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    color: #222;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+input[type="text"]:focus, 
+select:focus, 
+textarea:focus {
+    border-color: #333;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Gender Selection Styles */
+.gender-container {
+    margin-top: 15px;
+}
+
+.gender-label {
+    color: #666;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+/* Actions */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btn-submit, .btn-reset, .btn-discord {
+    padding: 12px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-submit {
+    background: #333;
+    color: #fff;
+    border: none;
+}
+
+.btn-reset {
+    background: transparent;
+    color: #333;
+    border: 1px solid #333;
+}
+
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Order Summary */
+.summary-container {
+    margin-top: 60px;
+    padding: 30px;
+    border: 2px dashed rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+.summary-box {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.6;
+    color: #222;
+    text-align: left;
+}
+
+.btn-discord {
+    background: #5865F2;
+    color: #fff;
+    border: none;
+    width: 100%;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
