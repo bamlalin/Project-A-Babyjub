@@ -26,7 +26,91 @@
     </nav>
 
     <main>
+        <section class="order-section">
+            <h1>ORDER DETAILS</h1>
 
+            <!-- ส่วนที่ 1: Rules & Terms -->
+            <div class="rules-container">
+                <p><strong>RULES & TERMS</strong></p>
+                <ul>
+                    <li>Queue Normal: 3 วัน</li>
+                    <li>Price: Single 25.- | Couple 45.-</li>
+                    <li>Special Queue: สำหรับ Queue x2 - x4 ให้ Request ใน Discord</li>
+                    <li>Requirement: แจ้งเรื่องการส่งไฟล์ชุดสูท/ฮู้ด ใน Ticket</li>
+                    <li>รบกวนโอนเงินและแจ้งโอนก่อนเริ่มงานทุกครั้ง</li>
+                </ul>
+            </div>
+
+            <!-- ส่วนที่ 2: Form -->
+            <form id="orderForm">
+                <div class="step-container">
+                    <p class="step-title">STEP 1: SELECT TYPE (เลือกรูปแบบ)</p>
+                    <div class="type-selection-wrapper">
+                        <!-- ปุ่มกดเลือก -->
+                        <div class="type-button-group">
+                            <input type="radio" id="type-single" name="orderType" value="single" checked>
+                            <label for="type-single" class="type-btn">
+                                <span class="btn-text">SINGLE (เดี่ยว) 25.-</span>
+                            </label>
+
+                            <input type="radio" id="type-couple" name="orderType" value="couple">
+                            <label for="type-couple" class="type-btn">
+                                <span class="btn-text">COUPLE (คู่) 45.-</span>
+                            </label>
+                        </div>
+
+                        <!-- ส่วนเลือกเพศ -->
+                        <div id="gender-wrapper" class="gender-container">
+                            <span class="gender-label">[ MALE | FEMALE ]</span>
+                            <select id="gender-select" name="gender" aria-label="Select Gender">
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="step-title">STEP 2: DETAILS (รายละเอียด)</p>
+                
+                <!-- ส่วนข้อมูลตัวละคร -->
+                <div id="characterInputs">
+                    <div class="character-details" id="char1">
+                        <p class="char-label">Character 1</p>
+                        <div class="input-group">
+                            <label>Select Face No.</label>
+                            <select name="faceNo1" class="dropdown-face">
+
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Eyes Color</label>
+                            <input type="text" name="eyesColor1" placeholder="[ Blue ]">
+                        </div>
+                        <div class="input-group">
+                            <label>Hair Color</label>
+                            <input type="text" name="hairColor1" placeholder="[ 46/46 ]">
+                        </div>
+                        <div class="input-group">
+                            <label>Tattoo & Additions</label>
+                            <textarea name="additions1" placeholder="[ Tattoo on neck, white glasses ]"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="submitBtn" class="btn-submit">SUBMIT</button>
+                    <button type="reset" id="resetBtn" class="btn-reset">RESET</button>
+                </div>
+            </form>
+
+            <!-- ส่วนที่ 3: Order Summary -->
+            <div id="orderSummary" class="summary-container" style="display: none;">
+                <p class="step-title">ORDER SUMMARY (สรุปออเดอร์)</p>
+                <div id="summaryText" class="summary-box">
+                </div>
+                <button id="copyDiscordBtn" class="btn-discord">COPY & GO TO DISCORD</button>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
