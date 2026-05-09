@@ -44,7 +44,7 @@
             <!-- ส่วนที่ 2: Form -->
             <form id="orderForm">
                 <div class="step-container">
-                    <p class="step-title">STEP 1: SELECT TYPE (เลือกรูปแบบ)</p>
+                    <p class="step-title">STEP 1: SELECT TYPE</p>
                     <div class="type-selection-wrapper">
                         <!-- ปุ่มกดเลือก -->
                         <div class="type-button-group">
@@ -70,13 +70,20 @@
                     </div>
                 </div>
 
-                <p class="step-title">STEP 2: DETAILS (รายละเอียด)</p>
+                <p class="step-title">STEP 2: DETAILS</p>
                 
                 <!-- ส่วนข้อมูลตัวละคร -->
                 <div id="characterInputs">
                     <div class="character-details" id="char1">
                         <p class="char-label">Character 1</p>
                         <div class="input-group">
+                            <label>Gender</label>
+                            <select name="gender1" class="dropdown-gender" aria-label="Select Gender for Character 1">
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </div>
+                                                <div class="input-group">
                             <label>Select Face No.</label>
                             <select name="faceNo1" class="dropdown-face">
 
@@ -105,7 +112,7 @@
 
             <!-- ส่วนที่ 3: Order Summary -->
             <div id="orderSummary" class="summary-container" style="display: none;">
-                <p class="step-title">ORDER SUMMARY (สรุปออเดอร์)</p>
+                <p class="step-title">ORDER SUMMARY</p>
                 <div id="summaryText" class="summary-box">
                 </div>
                 <button id="copyDiscordBtn" class="btn-discord">COPY & GO TO DISCORD</button>
