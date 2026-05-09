@@ -179,11 +179,15 @@ body::after {
 }
 
 .studio-header h1 {
-    font-size: 48px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: #1a1a1a;
-    line-height: 1.1;
+    font-size: 2.8rem;
+    color: #333;
+    text-transform: uppercase;
+    text-shadow: 
+        0 0 10px rgba(255, 255, 255, 0.8),
+        0 0 20px rgba(0, 0, 0, 0.05);
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
 }
 
 .studio-header h1 small {
@@ -349,4 +353,34 @@ body::after {
     box-shadow: 0 0 25px rgba(255, 238, 205, 0.4), 
                 0 0 10px rgba(0, 0, 0, 0.1);
     letter-spacing: 2px;
+}
+
+/* responsive content */
+@media (max-width: 768px) {
+    .status-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .queue-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 40px;
+    }
+
+    .side-preview {
+        display: none;
+    }
+
+    .queue-section {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .studio-header h1 {
+        font-size: 2.2rem;
+        text-align: center;
+    }
 }
